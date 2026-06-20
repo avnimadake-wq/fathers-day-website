@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>To the First Hero I Ever Knew</title>
+
+    <style>
+
+        body{
+            background-image:
+            linear-gradient(
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+            ),
+            url("photos/hero.jpg");
+
+            background-size:cover;
+            background-position:center;
+
+            color:white;
+            text-align:center;
+            font-family:Georgia,serif;
+            padding-top:0;
+            height:100vh;
+            margin:0;
+            
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+        }
+
+        h1{
+            color:gold;
+            font-size:60px;
+        }
+
+        p{
+            font-size:24px;
+        }
+        
+         button{
+    background-color:gold;
+    color:black;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:o.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+    </style>
+
+</head>
+
+<body>
+
+    <h1>To the First Hero I Ever Knew</h1>
+
+    <p>Happy Father's Day, Dad.</p>
+
+    <p>A small gift made with love by Arianna ❤️</p>
+
+    <a href="memories.html">
+    <button>
+        Begin the Journey →
+    </button>
+</a>
+    Click Me
+<p id="letter" style="display:none;">
+    Thank you for every sacrifice, every smile, and every lesson.
+    <br><br>
+    Love,
+    Arianna ❤️
+</p>
+</button>
+<script>
+
+function showLetter(){
+    document.getElementById("letter").style.display = "block";
+}
+
+</script>
+
+</body>
+
+</html>
